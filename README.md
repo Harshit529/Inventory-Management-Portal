@@ -55,7 +55,7 @@ Web Developer | Building Practical Web Applications
 ![Dashboard](dashboard.png)
 
 ### AI Purchasing
-![AI Purchasing](AIpurchasing.png)
+![AI Purchasing](AIPurchasing.png)
 
 ### Purchased Order
 ![Purchased Order](purchasedorder.png)
