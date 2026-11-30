@@ -48,3 +48,17 @@ This project was developed to make inventory management more organized, accessib
 
 Web Developer | Building Practical Web Applications
 
+
+## Project Screenshots
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### AI Purchasing
+![AI Purchasing](AIpurchasing.png)
+
+### Purchased Order
+![Purchased Order](purchasedorder.png)
+
+### Rate Comparison
+![Rate Comparison](ratecomparison.png)
